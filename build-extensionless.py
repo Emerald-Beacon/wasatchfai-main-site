@@ -110,6 +110,12 @@ RETIRED = [
     ("/post/what-is-a-dual-syndesmosis-tightrope-and-how-does-it-improve-recovery",
      "/post/understanding-the-dual-syndesmosis-tightrope-a-modern-fixation-option",
      "consolidated: near-identical to the other TightRope post"),
+    ("/conscious-sedation",
+     "/services",
+     "service discontinued: the practice no longer offers conscious sedation"),
+    ("/conscious-sedation.html",
+     "/services",
+     "service discontinued: the practice no longer offers conscious sedation"),
 ]
 
 LEGACY = [

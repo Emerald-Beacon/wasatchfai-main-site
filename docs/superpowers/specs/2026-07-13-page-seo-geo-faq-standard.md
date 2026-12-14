@@ -74,7 +74,7 @@ YMYL (medical) podiatry site.
 ## Utility / forms / legal pages (light-appropriate)
 
 Pages: book-appointment, feedback, plans-pricing, patient-intake-forms, new-patient,
-medical-history, summary-of-npp, recovery-instructions, nail-proceedure, conscious-sedation,
+medical-history, summary-of-npp, recovery-instructions, nail-proceedure,
 diabetic-foot-care-1, limb-salvage, shop, members, covid-19-response, services-list.
 
 - Clean, correct, useful. Proper unique meta + canonical + breadcrumb.

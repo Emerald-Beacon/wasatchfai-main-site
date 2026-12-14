@@ -201,7 +201,7 @@ Every new post links to, at minimum:
    `../lateral-ankle-instability`, `../talar-dome-lesions`, `../tarsal-tunnel-syndrome`,
    `../posterior-tibial-tendon`, `../arthritis`, `../rheumatoid-arthritis`, `../gout`,
    `../flat-feet`, `../ingrown-nails`, `../nail-proceedure`,
-   `../dual-syndesmosis-tightrope`, `../conscious-sedation`, `../recovery`
+   `../dual-syndesmosis-tightrope`, `../recovery`
 2. **2–3 sibling posts in the same cluster**
 3. **`../book-appointment`** in the closing CTA band
 4. **A city or clinic page** where the topic is genuinely local

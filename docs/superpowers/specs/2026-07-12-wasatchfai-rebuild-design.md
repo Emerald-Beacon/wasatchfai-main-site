@@ -40,7 +40,7 @@ Mirrors the live site's ~50 URLs.
 
 - **Primary nav:** Home · Staff · Services · Recovery · Locations · Blog · Contact
 - **Conditions/Services (~25 detail pages):** achilles-tendonitis, ankle-fractures,
-  arthritis, calcaneal-fractures, charcot-arthropathy, conscious-sedation,
+  arthritis, calcaneal-fractures, charcot-arthropathy,
   custom-orthotics, diabetic-foot-care, dual-syndesmosis-tightrope,
   fifth-metatarsal-fractures, flat-feet, gout, hallux-rigidus, ingrown-nails,
   lapiplasty, lateral-ankle-instability, limb-salvage, lisfranc-injuries,
